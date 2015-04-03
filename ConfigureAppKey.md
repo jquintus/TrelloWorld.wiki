@@ -23,3 +23,6 @@ Scroll down to the **app settings** section and enter a new setting
 
 
 *Note*: Trello.Token will be filled in during the next step.
+
+## Next ##
+[[Configure Trello Token|ConfigureTrelloToken]]
