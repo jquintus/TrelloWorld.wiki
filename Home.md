@@ -8,8 +8,6 @@ Welcome to the TrelloWorld wiki!
 1. [[Configure Trello Token|ConfigureTrelloToken]]
 1. [[Configure GitHub Webhook|ConfigureGitHubWebhook]]
 
-![](../blob/master/TrelloWorld/TrelloWorld.Server/Assets/Azure_Config.png?raw=true)
-
 # Usage
 
 To use TrelloWorld once it has been installed, all you need to do is add `Trello(cardId)` to the message of your commit.  It will automatically update the Trello card with the commit message.
