@@ -15,7 +15,7 @@ Now that the TrelloWorld service is set up and running, all you need to do is se
 3. Click the **Add webhook** button on the top right.
 
   ![](https://github.com/jquintus/TrelloWorld/blob/master/TrelloWorld/TrelloWorld.Server/Assets/GitHub_AddWebhook.png?raw=true)
-  ![](../blob/master/TrelloWorld/TrelloWorld.Server/Assets/GitHub_AddWebHook.png?raw=true)
+  ![](../blob/master/TrelloWorld/TrelloWorld.Server/Assets/GitHub_AddWebhook.png?raw=true)
 
 4.  Configure the webhook to match what we have below
 
