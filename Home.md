@@ -8,6 +8,7 @@ Welcome to the TrelloWorld wiki!
 1. [[Configure Trello Token|ConfigureTrelloToken]]
 1. [[Configure GitHub Webhook|ConfigureGitHubWebhook]]
 
+![](../blob/master/TrelloWorld/TrelloWorld.Server/Assets/Azure_Config.png?raw=true)
 
 # Usage
 
