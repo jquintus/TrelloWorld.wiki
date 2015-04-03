@@ -1,4 +1,5 @@
-Welcome to the TrelloWorld wiki!
+TrelloWorld is a web service that allows you to automatically add comments to Trello cards when you push code to GitHub.  It is designed to be run as a free Azure website.  
+
 
 # Installation
 
