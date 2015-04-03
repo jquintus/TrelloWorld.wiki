@@ -20,4 +20,4 @@ The card id is in the URL when the card is shown.
 
 For example, if the URL is trello.com/c/**DjNdcbpd**/1-name-of-card the id is `DjNdcbpd`
 
-![](../blob/master/TrelloWorld/TrelloWorld.Server/Assets/Trello_CardId.png?raw=true)
+![](blob/master/TrelloWorld/TrelloWorld.Server/Assets/Trello_CardId.png?raw=true)
