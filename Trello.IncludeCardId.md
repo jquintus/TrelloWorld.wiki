@@ -3,7 +3,7 @@
 | **Key**      | Trello.IncludeCardId | 
 | **Default**  | false | 
 ### Description
-When set to `false`, the Trello card id found with the [[CardIdRegex | OptionalConfiguration#cardidregex]] will be stripped out of the commit message before being pushed to Trello.
+When set to `false`, the Trello card id found with the [[CardIdRegex | Trello.CardIdRegex]] will be stripped out of the commit message before being pushed to Trello.
 
 When set to `true` the commit message will retain the card id unchanged.
 
