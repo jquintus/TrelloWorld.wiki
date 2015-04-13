@@ -1,9 +1,8 @@
-## Optional Configuration
 The following  values can be supplied in the web.config or customized through the Azure Management Portal in the same was as the [[app key|ConfigureAppKey]] or [[Trello token|ConfigureTrelloToken]].  If left blank, they will use their default settings.
 
 All settings are optional and have sensible defaults.
 
-### Branches
+## Branches
 | | |
 | ------------ |-------------|
 | **Key**      | Trello.Branches | 
@@ -11,42 +10,75 @@ All settings are optional and have sensible defaults.
 | **Examples**  | master | 
 |               | master,branch1; branch2 | 
 
-#### Description
+### Description
 A comma or semicolon seperated list of branches to watch.
 
 If set to empty, all commits are pushed to Trello.
 If set a value, only branches listed will be listend to when pushing to Trello
 
-#### Examples
+### Examples
 With the following value
 
     master, release
 
 Trello cards will only be updated when a commit is pushed to the `master` or `release` branch.
 
-### CardIdRegex
+## CardIdRegex
 | | |
 | ------------ |-------------|
 | **Key**      | Trello.CardIdRegex | 
 | **Default**  | trello\s*\(\s*(?<cardId>\w+)\s*\) | 
-#### Description
-This regular expression will be used to find the Trello card id in the commit message.  The default value 
-#### Examples
+### Description
+This regular expression will be used to find the Trello card id in the commit message.  The default value will search for ids in the format of `Trello(<cardId>)`
 
-### IncludeCardId
+**Notes**
+* Use a named group `cardId` in the regular expression to specify the card id.
+* All regular expressions will be case insensitive.
+
+## IncludeCardId
 | | |
 | ------------ |-------------|
 | **Key**      | Trello.IncludeCardId | 
 | **Default**  | false | 
-#### Description
-#### Examples
+### Description
+When set to `false`, the Trello card id found with the [[CardIdRegex | OptionalConfiguration#cardidregex]] will be stripped out of the commit message before being pushed to Trello.
 
-### IncludeLinkToCommit
+When set to `true` the commit message will retain the card id unchanged.
+
+### Examples
+**True**
+
+The message 
+
+    Made flux capacitor more efficient.  
+    Flux capicitor only needs 1.12 gigawats
+    Trello(YL2Iyg4I)
+    
+Will be sent as
+
+    Made flux capacitor more efficient.  
+    Flux capicitor only needs 1.12 gigawats
+
+**False**
+
+The message 
+
+    Made flux capacitor more efficient.  
+    Flux capicitor only needs 1.12 gigawats
+    Trello(YL2Iyg4I)
+    
+Will be sent as
+
+    Made flux capacitor more efficient.  
+    Flux capicitor only needs 1.12 gigawats
+    Trello(YL2Iyg4I)
+
+## IncludeLinkToCommit
 
 | | |
 | ------------ |-------------|
 | **Key**      | Trello.IncludeLinkToCommit | 
 | **Default**  | false | 
-#### Description
-#### Examples
+### Description
+### Examples
 
